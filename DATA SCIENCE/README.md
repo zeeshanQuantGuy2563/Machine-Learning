@@ -1,1 +1,0 @@
-This is a repo where i share my progress with all of you on Machine learning.
